@@ -4,13 +4,13 @@
    1. Visual Paradigm Installed (take note of the installation folder path).
    2. JDK 17,21 or other LTS version, configured in intelJ.
    3. Maven installed and configured.
-2. Add Visual Paradigm Libraries:\
+2. Add Visual Paradigm Libraries: \
    IntelliJ needs to recognize the VP classes (such as the RV class).
    1. Go to ***File > Project Structure > Libraries***.
    2. Click the + button (Java).
    3. Navigate to the Visual Paradigm installation folder, enter the **lib** folder, and select the **vpplatform.jar** file.
    4. Click OK to apply.
-3. Configure Run/Debug in IntelliJ:\
+3. Configure Run/Debug in IntelliJ: \
    To open Visual Paradigm and load your code in real time
    1. In the top menu, go to ***Run > Edit Configurations***.
    2. Click the + button and select **Application**.
@@ -23,7 +23,7 @@
    | **Program arguments** | `debug` |
    | **Working directory** | *[Path to the bin folder inside VP's installation folder]* |
 
-4. Click on the ***Modify options*** link and check the options as shown in the image:\
+4. Click on the ***Modify options*** link and check the options as shown in the image:
 <img width="396" height="664" alt="img" src="https://github.com/user-attachments/assets/cd43fa41-adca-4f09-8363-f3a594eeb5cc" />
 
 5. In the Before launch section (at the bottom of the window):
