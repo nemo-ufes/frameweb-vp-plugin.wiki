@@ -1,3 +1,1 @@
-Welcome to the frameweb-vp-plugin wiki!
-
-Unfortunately, this is still work in progress... 
+Our team is currently developing a plugin that will enable integration between [the FrameWeb Method](https://nemo.inf.ufes.br/en/projetos/frameweb/) and Visual Paradigm. With our easy-to-install plugin, you can quickly create FrameWeb models within the Visual Paradigm environment allowing code generation for Web applications that comply with FrameWeb's conventions and best practices. Additionally, the user can create new templates with diferent frameworks and import them into the plugin.
