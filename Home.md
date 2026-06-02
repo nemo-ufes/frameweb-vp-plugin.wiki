@@ -1,1 +1,5 @@
-Our team is currently developing a plugin that will enable integration between [the FrameWeb Method](https://nemo.inf.ufes.br/en/projetos/frameweb/) and Visual Paradigm. With our easy-to-install plugin, you can quickly create FrameWeb models within the Visual Paradigm environment allowing code generation for Web applications that comply with FrameWeb's conventions and best practices. Additionally, the user can create new templates with diferent frameworks and import them into the plugin.
+FrameWeb is a Framework-based Design Method for Web Engineering. It bridges the gap between conceptual modeling and modern web development by incorporating concepts from well-established software frameworks (such as Front Controller, Dependency Injection, and Object-Relational Mapping) directly into architectural design models.
+
+Modern Web Information Systems (WISs) heavily rely on these frameworks to avoid reinventing basic architectural patterns, reducing development costs and improving software quality. FrameWeb systematic method, coupled with tools that automate parts of the development process, aids developers in constructing WISs that take full advantage of these framework foundations. 
+
+The ultimate goal of the FrameWeb project is to provide methods, languages, and tools to streamline web application design and enhance project documentation.
