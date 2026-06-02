@@ -8,14 +8,14 @@ or InteliJ(student): https://www.jetbrains.com/idea/download/?section=windows
 **Only for Windows Users**:
 - Git Bash: https://git-scm.com/downloads
 
-## Automatic:
+## Automatic
 - **Windows**, open `Git Bash` ;
 - **Linux / MacOS**, open `Terminal` and type:
 ```
 bash <(curl -sL https://raw.githubusercontent.com/nemo-ufes/frameweb-vp-plugin/main/install.sh)
 ```
 
-## Manual:
+## Manual
 Open `pom.xml`, and:
 - Edit: `<!-- APP_PATH -->` to the **PATH** of your Visual Paradigm's **Application Folder**.
 - Edit: `<!-- PLUGIN_PATH -->` to the **PATH** of your Visual Paradigm's **Plugin Folder**.
