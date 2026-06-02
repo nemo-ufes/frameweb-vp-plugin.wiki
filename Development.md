@@ -24,7 +24,8 @@
    | **Working directory** | *[Path to the bin folder inside VP's installation folder]* |
 
 4. Click on the ***Modify options*** link and check the options as shown in the image:\
-![Modify options](<img width="396" height="664" alt="img" src="https://github.com/user-attachments/assets/2b1254ef-7758-4ca2-b8c1-b03d330779c8" />)
+<img width="396" height="664" alt="img" src="https://github.com/user-attachments/assets/cd43fa41-adca-4f09-8363-f3a594eeb5cc" />
+
 5. In the Before launch section (at the bottom of the window):
    1. Ensure that the Maven Goal is listed below "Build" in the list.
    2. Click the ***+*** button and select ***Run Maven Goal***.
