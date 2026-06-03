@@ -29,7 +29,7 @@ This dropdown is used to adjust the Java logging level. The list contains: OFF, 
 
 <img width="485" height="472" alt="image" src="https://github.com/user-attachments/assets/9756760a-1ad6-40d8-a51a-51a0dcaa8993" />
 
->[!TODO:]
+>[TODO]
 >procurar informação dessas configurações pra fazer a explicação de cada modificador.
 
 ## FrameWeb Extensions Added
