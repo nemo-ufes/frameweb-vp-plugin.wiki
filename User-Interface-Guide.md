@@ -1,0 +1,17 @@
+## Interface Overview
+### FrameWeb Tools Code Generation Settings:
+<img width="483" height="274" alt="image" src="https://github.com/user-attachments/assets/4e6412e2-efab-4303-b57e-cea8251268df" />
+
+* **Template Selector Box:** \
+This Select box contains all the templates installed in your plugin. The template that is selected will be used the moment the Generate Code button is pressed.
+* **Import Button:** \
+This button is used to install new templates. It opens a file chooser where you can select either a template ZIP file or a template folder. See the [[Template Management]] section for more information.
+* **Output Text Field:** \
+This text field is used to paste a specific directory path. It is also used to view the path where the code will be generated.
+* **Output Selector Button:** \
+This button complements the Output Text Field. It opens a directory chooser so you can choose where the folder containing the generated code will be created. 
+* **Generate Code Button:** \
+This button triggers the code generation engine. When pressed, the plugin takes the selected output path and template, generates the code, and immediately opens the directory where it was generated.
+
+>[!NOTE]
+>The generator already places everything inside a folder named after your project.
