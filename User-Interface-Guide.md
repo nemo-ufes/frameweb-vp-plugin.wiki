@@ -20,3 +20,16 @@ This button triggers the code generation engine. When pressed, the plugin takes 
 <img width="336" height="120" alt="image" src="https://github.com/user-attachments/assets/67ce7707-ef2d-4afe-9260-3f76f6464fcd" />
 
 ``Work in Progress``
+
+### FrameWeb Tools Settings:
+<img width="480" height="441" alt="image" src="https://github.com/user-attachments/assets/fd04f77b-88e6-47c6-9ab5-673c4f4c053a" />
+
+* **Logging Level:** \
+This dropdown is used to adjust the Java logging level. The list contains: OFF, SEVERE, WARNING, INFO, CONFIG, FINE, FINER, FINEST, ALL. You can read more about it in the [official Java documentation](https://docs.oracle.com/en/java/javase/22/docs/api/java.logging/java/util/logging/Level.html).
+
+<img width="485" height="472" alt="image" src="https://github.com/user-attachments/assets/9756760a-1ad6-40d8-a51a-51a0dcaa8993" />
+
+TODO: procurar informação dessas configurações pra fazer a explicação de cada modificador.
+
+## FrameWeb Extensions Added
+
