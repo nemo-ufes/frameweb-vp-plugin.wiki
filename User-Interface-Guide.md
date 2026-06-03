@@ -32,4 +32,4 @@ This dropdown is used to adjust the Java logging level. The list contains: OFF, 
 TODO: procurar informação dessas configurações pra fazer a explicação de cada modificador.
 
 ## FrameWeb Extensions Added
-
+The plugin works by adding new stereotypes that restrict which stereotypes can be applied at the next level, making it easier to include the stereotypes and constraints defined by the FrameWeb language for classes, attributes, and associations. Each model (Entity, Persistence, and Application) had extensions added.
