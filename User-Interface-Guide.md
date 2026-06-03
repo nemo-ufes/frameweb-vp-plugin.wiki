@@ -15,3 +15,8 @@ This button triggers the code generation engine. When pressed, the plugin takes 
 
 >[!NOTE]
 >The generator already places everything inside a folder named after your project.
+
+### Check FrameWeb Model:
+<img width="336" height="120" alt="image" src="https://github.com/user-attachments/assets/67ce7707-ef2d-4afe-9260-3f76f6464fcd" />
+
+``Work in Progress``
