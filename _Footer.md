@@ -1,8 +1,8 @@
 ---
 <p align="center">
   <a href="Home">🏠 Wiki Home</a> • 
-  <a href="https://github.com/seu-usuario/seu-repositorio">💻 GitHub Repository</a> • 
-  <a href="https://github.com/seu-usuario/seu-repositorio/issues">🪲 Report an Issue</a>
+  <a href="https://github.com/nemo-ufes/frameweb-vp-plugin">💻 GitHub Repository</a> • 
+  <a href="https://github.com/nemo-ufes/frameweb-vp-plugin/issues">🪲 Report an Issue</a>
 </p>
 
 <p align="center">
