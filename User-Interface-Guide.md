@@ -1,5 +1,5 @@
-##​ Interface Overview 🖥️
-### FrameWeb Tools Code Generation Settings: ⌨️
+##​ 🖥️ Interface Overview 
+### FrameWeb Tools Code Generation Settings:
 <img width="483" height="274" alt="image" src="https://github.com/user-attachments/assets/4e6412e2-efab-4303-b57e-cea8251268df" />
 
 * **Template Selector Box:** \
@@ -16,12 +16,12 @@ This button triggers the code generation engine. When pressed, the plugin takes 
 >[!NOTE]
 >The generator already places everything inside a folder named after your project.
 
-### Check FrameWeb Model: ✅​
+###​ Check FrameWeb Model: 
 <img width="336" height="120" alt="image" src="https://github.com/user-attachments/assets/67ce7707-ef2d-4afe-9260-3f76f6464fcd" />
 
 ``Work in Progress``
 
-### FrameWeb Tools Settings: ⚙️​
+### FrameWeb Tools Settings: ​
 <img width="480" height="441" alt="image" src="https://github.com/user-attachments/assets/fd04f77b-88e6-47c6-9ab5-673c4f4c053a" />
 
 * **Logging Level:** \
@@ -39,6 +39,6 @@ The plugin works by adding new stereotypes that restrict which stereotypes can b
 
 
 
-### ​Further Reading 📃
+## 📃 ​Further Reading 
 For a detailed practical application and historical context of these extensions, please refer to:
-* [Autor do Artigo], "[Título do Artigo Aqui]".
+* Link e nome do autor (artigo do igor).
