@@ -119,3 +119,30 @@ public class Book {
 }
 ```
 >[!Warning]: This output is illustrative — the exact structure depends on the actual .ftl files used in a given template set and corresponding UML Model.
+
+## How Code Generation Works
+
+Code generation is triggered from the plug-in's context menu inside Visual Paradigm. The user selects a template set and an output directory, then runs the generator.
+
+### Generation Process
+
+1. **Template set selection** — The user picks which template set to use (e.g., _spring_). This determines which `config.json` and `.ftl` files will drive the generation.
+
+2. **Model traversal** — The generator walks through the elements of the FrameWeb model created in the editor (packages, classes, attributes, associations) and identifies their FrameWeb stereotypes (e.g., _persistent_, _dao_, _service-interface_).
+
+3. **Entry point lookup** — For each recognized model element type, the generator looks up the corresponding entry in `config.json` to determine which `.ftl `template file should handle it and what file extension the output should have.
+
+4. **Data extraction** — Utility classes extract the relevant information from each model element (class name, attributes, types, stereotypes, constraints, associations) and expose it to the template engine.
+
+5. **Template rendering** — Apache FreeMarker processes the selected `.ftl`file, substituting the extracted model data into the template's directives (`${...}`, `<#list>`, `<#if>`, `<#include>`) to produce the final source code.
+
+6. **File output** — The rendered result is written to the output directory, using the file extension defined in `config.json`, mirroring the package/folder structure of the model.
+
+### Scope of Generation
+
+Code generation currently supports the Entity, Persistence, and Application models (entities, DAOs, services, and related interfaces). Generation for the Navigation Model (pages and controllers) is still under development.
+
+### Customization
+
+Because generation is entirely template-driven, adapting the generator to a new framework or language doesn't require changing the plug-in's source code — it only requires creating a new template set (a config.json plus the corresponding .ftl files). This is what allows the same FrameWeb model to generate code for different technology stacks.
+
