@@ -140,9 +140,10 @@ Code generation is triggered from the plug-in's context menu inside Visual Parad
 
 ### Scope of Generation
 
-Code generation currently supports the Entity, Persistence, and Application models (entities, DAOs, services, and related interfaces). Generation for the Navigation Model (pages and controllers) is still under development.
+Code generation currently supports the Entity, Persistence, and Application models (_entities_, _DAOs_, _services_, and `related interfaces`). Generation for the Navigation Model (pages and controllers) is still under development.
 
 ### Customization
 
-Because generation is entirely template-driven, adapting the generator to a new framework or language doesn't require changing the plug-in's source code — it only requires creating a new template set (a config.json plus the corresponding .ftl files). This is what allows the same FrameWeb model to generate code for different technology stacks.
+Because generation is entirely template-driven, adapting the generator to a new framework or language doesn't require changing the plug-in's source code — it only requires creating a new template set (a `config.json` plus the corresponding `.ftl` files). This is what allows the same FrameWeb model to generate code for different technology stacks.
 
+## Installation 
