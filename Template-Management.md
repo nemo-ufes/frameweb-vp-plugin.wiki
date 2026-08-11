@@ -140,7 +140,7 @@ Code generation is triggered from the plug-in's context menu inside Visual Parad
 
 ### Scope of Generation
 
-Code generation currently supports the Entity, Persistence, and Application models (_entities_, _DAOs_, _services_, and `related interfaces`). Generation for the Navigation Model (pages and controllers) is still under development.
+Code generation currently supports the Entity, Persistence, and Application models (_entities_, _DAOs_, _services_, and _related interfaces_). Generation for the Navigation Model (pages and controllers) is still under development.
 
 ### Customization
 
