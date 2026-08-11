@@ -1,4 +1,4 @@
-## 🖥️ Interface Overview
+## Interface Overview
 ### FrameWeb Tools Code Generation Settings:
 <img width="483" height="274" alt="image" src="https://github.com/user-attachments/assets/4e6412e2-efab-4303-b57e-cea8251268df" />
 
@@ -76,6 +76,6 @@ The plugin features customized context menus to quickly assign FrameWeb architec
   <sub><b>Figure:</b> Context menu for applying stereotypes to generalizations in the Entity Model.</sub>
 </p>
 
-## 📃 ​Further Reading 
+## ​Further Reading 
 For a detailed practical application and historical context of these extensions, please refer to:
 * Link e nome do autor (artigo do igor).
