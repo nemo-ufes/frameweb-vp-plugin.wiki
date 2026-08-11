@@ -10,22 +10,24 @@ Each template set is organized inside its own directory containing:
 
 Example directory layout:
 
-templates \
-└── template-set-name \
-&nbsp;&nbsp;&nbsp;&nbsp;├── config.json \
-&nbsp;&nbsp;&nbsp;&nbsp;├── EntityClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── MappedSuperClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── EmbeddableClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── DaoClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── DaoInterfaceTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── ServiceClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── ServiceInterfaceTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── ControllerClassTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── AttributeTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── AttributeGetterSetterTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── AssociationTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;├── AssociationGetterSetterTemplate.ftl \
-&nbsp;&nbsp;&nbsp;&nbsp;└── ... \
+```
+templates 
+└── <template-set-name> 
+  ├── config.json 
+  ├── EntityClassTemplate.ftl 
+  ├── MappedSuperClassTemplate.ftl 
+  ├── EmbeddableClassTemplate.ftl 
+  ├── DaoClassTemplate.ftl 
+  ├── DaoInterfaceTemplate.ftl 
+  ├── ServiceClassTemplate.ftl 
+  ├── ServiceInterfaceTemplate.ftl 
+  ├── ControllerClassTemplate.ftl 
+  ├── AttributeTemplate.ftl 
+  ├── AttributeGetterSetterTemplate.ftl 
+  ├── AssociationTemplate.ftl 
+  ├── AssociationGetterSetterTemplate.ftl 
+  └── ... 
+```
 
 ## Configuration
 
@@ -48,3 +50,5 @@ Exemple config.JSON:
   "controller": { "template": "ControllerClassTemplate.ftl", "extension": ".java" }
 }
 ```
+
+## 
