@@ -149,3 +149,9 @@ Because generation is entirely template-driven, adapting the generator to a new 
 ## Installation 
 
 One of the core design goals of the FrameWeb Tools plugin is simplicity and extensibility. Expanding the code generation capabilities to support new frameworks, libraries, or target languages does not require altering the plugin’s source code or recompiling Java packages. Whether you want to support a new technology stack (such as Spring Boot, React, Vue, or NestJS) or share your team's custom coding guidelines with colleagues, adding a new template package is **plug-and-play**.
+
+To share a template set with a colleague or student, simply send them a .zip file or copy the template folder. As detailed in the previous sections, a complete template package includes:
+
+* `config.json`: The core manifest mapping FrameWeb model types to template files and output destinations.
+
+* **Modular** `.ftl` **Files**: The Apache FreeMarker files defining how classes, attributes, methods, associations, getters, and setters are generated.
