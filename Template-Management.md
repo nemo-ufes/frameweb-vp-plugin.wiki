@@ -155,3 +155,11 @@ To share a template set with a colleague or student, simply send them a .zip fil
 * `config.json`: The core manifest mapping FrameWeb model types to template files and output destinations.
 
 * **Modular** `.ftl` **Files**: The Apache FreeMarker files defining how classes, attributes, methods, associations, getters, and setters are generated.
+
+### How to install:
+
+<p align="center">
+  <<img width="485" height="276" alt="Captura de tela 2026-08-18 154934" src="https://github.com/user-attachments/assets/425be440-b847-48c8-a0cb-a9cd5c993d9c" />/><br>
+  <sub><b>Figure: 1 </b> Generate Code Menu.</sub>
+</p>
+1. 
