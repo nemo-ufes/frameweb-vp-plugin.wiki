@@ -147,3 +147,5 @@ Code generation currently supports the Entity, Persistence, and Application mode
 Because generation is entirely template-driven, adapting the generator to a new framework or language doesn't require changing the plug-in's source code — it only requires creating a new template set (a `config.json` plus the corresponding `.ftl` files). This is what allows the same FrameWeb model to generate code for different technology stacks.
 
 ## Installation 
+
+One of the core design goals of the FrameWeb Tools plugin is simplicity and extensibility. Expanding the code generation capabilities to support new frameworks, libraries, or target languages does not require altering the plugin’s source code or recompiling Java packages. Whether you want to support a new technology stack (such as Spring Boot, React, Vue, or NestJS) or share your team's custom coding guidelines with colleagues, adding a new template package is **plug-and-play**.
