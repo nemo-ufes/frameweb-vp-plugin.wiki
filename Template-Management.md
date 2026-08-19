@@ -165,17 +165,25 @@ To share a template set with a colleague or student, simply send them a .zip fil
 1. Click the "Add New Template" button, as shown in Figure 1.
 
 <p align="center"> 
-<br> img width="598" height="427" alt="Captura de tela 2026-08-18 155114" src="https://github.com/user-attachments/assets/e2ccf293-1e56-4be8-b583-ced740d64e03" /><br>
+<br><img width="598" height="427" alt="Captura de tela 2026-08-18 155114" src="https://github.com/user-attachments/assets/e2ccf293-1e56-4be8-b583-ced740d64e03" /><br>
   <sub><b>Figure: 2 </b> Visual Paradigm folder selection screen. .</sub>
 </p>
 
 2. A Visual Paradigm directory selection window will appear, as illustrated in Figure 2. Locate your `.zip` file or template folder, and click **Open**.
 
 <p align="center"> 
-<br> img width="483" height="271" alt="Captura de tela 2026-08-18 155139" src="https://github.com/user-attachments/assets/5d509414-cd3f-47a7-aeca-360964f83c6f" /><br>
+<br><img width="483" height="271" alt="Captura de tela 2026-08-18 155139" src="https://github.com/user-attachments/assets/5d509414-cd3f-47a7-aeca-360964f83c6f" /><br>
   <sub><b>Figure: 3 </b> Success message.</sub>
 </p>
 
 3. If the selected file was a directory or a `.zip` file, a success message will appear, as shown in Figure 3.
 
-[!warning] It is important to emphasize that the plugin (at the time of writing) does not verify whether the files are correct or properly configured. If you encounter any issues, please carefully read the Templates section of this wiki to create a template that works properly.
+>[!WARNING]
+It is important to emphasize that the plugin (at the time of writing) does not verify whether the files are correct or properly configured. If you encounter any issues, please carefully read the Templates section of this wiki to create a template that works properly.
+
+<p align="center"> 
+<br> <img width="485" height="273" alt="Captura de tela 2026-08-18 155201" src="https://github.com/user-attachments/assets/87b928b0-baf6-47c5-9d18-0197f93e2758" /><br>
+  <sub><b>Figure: 4 </b> Updated template list.</sub>
+</p>
+
+4. If everything went well, when you open your template list, you will notice that your new template can now be selected, as illustrated in Figure 4.
