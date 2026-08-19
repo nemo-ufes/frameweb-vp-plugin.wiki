@@ -156,8 +156,6 @@ To share a template set with a colleague or student, simply send them a .zip fil
 
 * **Modular** `.ftl` **Files**: The Apache FreeMarker files defining how classes, attributes, methods, associations, getters, and setters are generated.
 
-### How to install:
-
 <p align="center"> 
 <br><img width="485" height="276" alt="Captura de tela 2026-08-18 154934" src="https://github.com/user-attachments/assets/d016097f-3720-463e-9496-cd447850b9ba"/><br>
   <sub><b>Figure: 1 </b> Add template button location.</sub>
